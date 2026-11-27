@@ -66,8 +66,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kira0888&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;locale=pt-br" alt="Estatísticas do GitHub de Kira0888" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kira0888&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;locale=pt-br" alt="Linguagens mais usadas por Kira0888" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kira0888&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;locale=pt-br&amp;count_private=true&amp;include_all_commits=true" alt="Estatísticas do GitHub de Kira0888" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kira0888&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;locale=pt-br&amp;langs_count=6" alt="Linguagens mais usadas por Kira0888" />
 
 <br/>
 
