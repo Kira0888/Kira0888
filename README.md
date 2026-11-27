@@ -97,3 +97,13 @@
 **🥷 Dattebayo, e que o seu `build` passe de primeira.**
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Kira0888/Kira0888/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animação de uma cobrinha percorrendo o gráfico de contribuições de Kira0888" />
+
+<sub><i>🐍 A cobrinha devorando meus commits. Atualizada todo dia.</i></sub>
+
+</div>

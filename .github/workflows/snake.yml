@@ -1,0 +1,36 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # 00:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+# Menor privilegio: apenas o necessario para publicar na branch output
+permissions:
+  contents: write
+
+# Evita duas execucoes publicando na branch output ao mesmo tempo
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gerar SVG da cobrinha
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
